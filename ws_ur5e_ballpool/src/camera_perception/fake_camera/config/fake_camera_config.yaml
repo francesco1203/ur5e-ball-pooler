@@ -6,10 +6,10 @@ billiard_table:
 
 balls:
   - color: "red"
-    pos: [-0.080, -0.097]                     # Posizione rispetto al centro del tavolo
+    pos: [-0.083, -0.083]                     # Posizione rispetto al centro del tavolo
   - color: "white"
-    pos: [-0.028, 0.012]
+    pos: [-0.149, -0.003]
   - color: "blue"
-    pos: [-0.108, 0.108]
+    pos: [0.137, 0.071]
   - color: "yellow"
-    pos: [0.135, 0.061]
+    pos: [0.120, -0.061]

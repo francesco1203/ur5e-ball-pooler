@@ -22,7 +22,7 @@ start_image_view="false"                       #(*) true se vuoi avviare image_v
 # (*) = solo in modalità MuJoCo
 
 #esecuzione tiro
-execute_shot="true"                            #false se vuoi solo fare visualizzazione della scena e non eseguire il tiro (utile in fase di debug e setup)
+execute_shot="false"                            #false se vuoi solo fare visualizzazione della scena e non eseguire il tiro (utile in fase di debug e setup)
 use_real_game_engine="true"                    #true se vuoi usare il game engine reale, false se vuoi usare quello fake
 
 #logging

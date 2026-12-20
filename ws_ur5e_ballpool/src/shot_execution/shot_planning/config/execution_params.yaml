@@ -4,7 +4,7 @@
 task_node:
   ros__parameters:   
     user_confirm_for_right_detection: false        #user conferma le terne delle palline e le freeza
-    user_confirm_for_each_step: false             #user conferma ogni singolo passo dell'esecuzione
+    user_confirm_for_each_step: true             #user conferma ogni singolo passo dell'esecuzione
     user_confirm_for_first_move: false             #(*) user conferma il primo movimento del robot
     user_confirm_for_shot_execution: false         #(*) user conferma l'inizio dello shot
 

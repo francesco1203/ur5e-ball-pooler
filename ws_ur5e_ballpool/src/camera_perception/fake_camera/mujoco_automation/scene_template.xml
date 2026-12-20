@@ -29,6 +29,10 @@
       <!-- I giunti possono essere di tipo "size3" o "size1"  -->
       <!-- per info consulta https://www.universal-robots.com/articles/ur/robot-care-maintenance/max-joint-torques-cb3-and-e-series/-->
       
+      <!-- Le regole sono prese da una repository di Google che appositamente è stata creata per mujoco -->
+      <!-- per info consulta https://github.com/google-deepmind/mujoco_menagerie -->
+
+
       <!-- Definiamo le regole per gli attuatori di posizione per i giunti grandi -->
       <default class="size3">
         <position ctrlrange="-6.28319 6.28319" kp="2000" kv="400" forcerange="-150 150"/>
